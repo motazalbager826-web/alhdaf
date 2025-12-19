@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نادي الهدف</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <h1>نادي الهدف</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#about">عن النادي</a></li>
+                <li><a href="#teams">الفرق</a></li>
+                <li><a href="#matches">المباريات</a></li>
+                <li><a href="#news">الأخبار</a></li>
+                <li><a href="#gallery">معرض الصور</a></li>
+                <li><a href="#contact">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section id="home" class="home-section">
+        <h2>مرحبا بكم في نادي الهدف</h2>
+        <p>هنا تجد كل أخبار ومباريات فريقنا وأنشطته الرياضية.</p>
+
+        <!-- Slider -->
+        <div class="slider">
+            <div class="slides">
+                <img src="c.jpg" alt="صورة مباراة 1">
+                <img src="b.jpg" alt="صورة مباراة 2">
+                <img src="f.jpg" alt="صورة مباراة 3">
+            </div>
+            <a class="prev">&#10094;</a>
+            <a class="next">&#10095;</a>
+            <div class="dots-container">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2>عن النادي</h2>
+        <p>نادي الهدف هو نادي رياضي يهدف لتطوير الشباب في مختلف الرياضات، مع التركيز على كرة القدم. تأسس النادي عام 2010 ويعمل على تقديم برامج تدريبية متقدمة لأعضاءه.</p>
+    </section>
+
+    <!-- TEAMS -->
+    <section id="teams">
+        <h2>الفرق</h2>
+        <div class="team-cards">
+            <div class="card">
+                <h3>الفريق الأول</h3>
+                <p>أفضل اللاعبين يمثلون النادي في البطولات المحلية والدولية.</p>
+            </div>
+            <div class="card">
+                <h3>أكاديمية الشباب</h3>
+                <p>تدريب وتأهيل اللاعبين الصغار للوصول إلى الفريق الأول.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MATCHES -->
+    <section id="matches">
+        <h2>المباريات القادمة</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>التاريخ</th>
+                    <th>المباراة</th>
+                    <th>الوقت</th>
+                </tr>
+            </thead>
+            <tbody id="matches-table">
+                <tr>
+                    <td>20/12/2025</td>
+                    <td>نادي الهدف vs الهلال</td>
+                    <td>16:00</td>
+                </tr>
+                <tr>
+                    <td>27/12/2025</td>
+                    <td>نادي الهدف vs المريخ</td>
+                    <td>18:00</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- NEWS -->
+    <section id="news">
+        <h2>أخبار النادي</h2>
+        <div class="news-cards">
+            <div class="card">
+                <h3>فوز الفريق الأول</h3>
+                <p>حقق الفريق الأول فوزًا مثيرًا في مباراته الأخيرة بنتيجة 3-1.</p>
+            </div>
+            <div class="card">
+                <h3>انطلاق أكاديمية الصيف</h3>
+                <p>بدأت أكاديمية الشباب الصيفية لتدريب الأطفال على كرة القدم.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery">
+        <h2>معرض الصور</h2>
+        <div class="gallery-container">
+            <div class="gallery-item"><img src="c.jpg" alt="صورة 1"></div>
+            <div class="gallery-item"><img src="u.jpg" alt="صورة 2"></div>
+            <div class="gallery-item"><img src="h.jpg" alt="صورة 3"></div>
+            <div class="gallery-item"><img src="aa.jpg" alt="صورة 4"></div>
+            <div class="gallery-item"><img src="b.jpg" alt="صورة 5"></div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span class="close">&times;</span>
+        <img class="lightbox-img" src="">
+    </div>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2>اتصل بنا</h2>
+        <form id="contactForm">
+            <input type="text" name="name" placeholder="الاسم" required>
+            <input type="email" name="email" placeholder="البريد الإلكتروني" required>
+            <textarea name="message" placeholder="رسالتك" required></textarea>
+            <button type="submit">إرسال</button>
+        </form>
+        <div class="social">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2025 نادي الهدف. كل الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
